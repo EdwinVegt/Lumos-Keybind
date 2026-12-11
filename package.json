@@ -1,0 +1,11 @@
+{
+  "name": "Lumos-Keybind",
+  "version": "1.0.1",
+  "description": "Lumos keyboard shortcut",
+  "mafiahub": {
+    "clientScripts": [
+      "client/main.js"
+    ],
+    "files": []
+  }
+}
